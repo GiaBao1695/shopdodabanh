@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GB-Sport | Đồ Đá Banh Chuyên Nghiệp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="header-left">
+            <div class="logo">GB-SPORT</div>
+            <input type="text" id="searchInput" placeholder="Tìm sản phẩm...">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#ao-dau">ÁO THI ĐẤU CLB & QUỐC GIA</a></li>
+            <li><a href="#giay">Giày Bóng Đá</a></li>
+            <li><a href="#phu-kien">Phụ Kiện</a></li>
+        </ul>
+        <div class="nav-controls">
+    <div class="cart-wrapper" onclick="showCart()">
+        <div class="cart-icon-row">
+           Giỏ Hàng 🛒 <span id="cart-count">0</span>
+        </div>
+        <span class="cart-text"></span>
+    </div>
+    <div class="user-wrapper">
+        <a href="#" class="login-button" id="loginBtn">Đăng Nhập</a>
+        
+        <div id="userMenu" class="user-dropdown">
+            <div class="user-menu-header">
+                <div class="avatar-circle" id="userAvatar">US</div>
+                <div class="user-info-text">
+                    <p id="menuUserName" style="font-weight: bold; margin: 0;"></p>
+                    <p id="menuUserEmail" style="font-size: 12px; color: #888; margin: 0;"></p>
+                </div>
+            </div>
+            
+            <div class="user-menu-tabs">
+                <button class="menu-tab active" onclick="showAccountTab('info')">Thông tin</button>
+                <button class="menu-tab" onclick="showAccountTab('history')">Lịch sử mua</button>
+            </div>
+
+            <div id="acc-info" class="account-content active">
+                <p>🏅 Hạng: <b style="color: #555;">Thành viên Bạc</b></p>
+                <p>📅 Tham gia: <b id="joinDate">02/2026</b></p>
+            </div>
+
+            <div id="acc-history" class="account-content">
+                <div id="historyList">
+                    </div>
+            </div>
+
+            <div class="logout-action" id="logoutBtn">
+                <span style="color: #8B4513;">📜</span> Đăng xuất
+            </div>
+        </div>
+    </div>
+</div>
+    </nav>
+
+    <header class="hero">
+        <h1>CHINH PHỤC SÂN CỎ</h1>
+        <p>Trang phục thi đấu và phụ kiện chính hãng</p>
+        <a href="#ao-dau" class="btn-shop">XEM NGAY</a>
+    </header>
+
+    <main class="container">
+        <section id="ao-dau">
+            <h2 class="section-title">ÁO THI ĐẤU CLB & QUỐC GIA</h2>
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <img src="images/real.jpg" alt="Áo Real">
+                    <h3>Áo Real Madrid</h3>
+                    <p class="price">850.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/mc.jpg" alt="Áo MC">
+                    <h3>Áo Man City</h3>
+                    <p class="price">850.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/vietnam.jpg" alt="Áo VN">
+                    <h3>Áo Tuyển Việt Nam</h3>
+                    <p class="price">650.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/mu.jpg" alt="Áo MU">
+                    <h3>Áo Manchester United</h3>
+                    <p class="price">820.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/liver.jpg" alt="Áo Liverpool">
+                    <h3>Áo Liverpool</h3>
+                    <p class="price">820.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/barce.jpg" alt="Áo Barca">
+                    <h3>Áo Barcelona</h3>
+                    <p class="price">850.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/asenanl.jpg" alt="Áo Arsenal">
+                    <h3>Áo Arsenal</h3>
+                    <p class="price">820.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/chel.jpg" alt="Áo Chelsea">
+                    <h3>Áo Chelsea</h3>
+                    <p class="price">820.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/bayer.jpg" alt="Áo Bayern">
+                    <h3>Áo Bayern Munich</h3>
+                    <p class="price">850.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/juve.jpg" alt="Áo Juve">
+                    <h3>Áo Juventus</h3>
+                    <p class="price">850.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/psg.jpg" alt="Áo PSG">
+                    <h3>Áo PSG</h3>
+                    <p class="price">880.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/innter.webp" alt="Áo Inter">
+                    <h3>Áo Inter Milan</h3>
+                    <p class="price">820.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/acmilan.jpg" alt="Áo AC Milan">
+                    <h3>Áo AC Milan</h3>
+                    <p class="price">820.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/Brazil-2025.jpg" alt="Áo Brazil">
+                    <h3>Áo Tuyển Brazil</h3>
+                    <p class="price">750.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/argentina.jpg" alt="Áo Argentina">
+                    <h3>Áo Tuyển Argentina</h3>
+                    <p class="price">750.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/phap.jpg" alt="Áo Pháp">
+                    <h3>Áo Tuyển Pháp</h3>
+                    <p class="price">750.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/duc.jpg" alt="Áo Đức">
+                    <h3>Áo Tuyển Đức</h3>
+                    <p class="price">750.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/nhat.jpg" alt="Áo Nhật">
+                    <h3>Áo Tuyển Nhật Bản</h3>
+                    <p class="price">750.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/bồ đào nha.jpg" alt="Áo BĐN">
+                    <h3>Áo Tuyển Bồ Đào Nha</h3>
+                    <p class="price">750.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/dortmunf.jpg" alt="Áo Dortmund">
+                    <h3>Áo Dortmund</h3>
+                    <p class="price">820.000đ</p>
+                    <select class="size-select">
+                        <option value="">Chọn size</option>
+                        <option value="S">Size S</option>
+                        <option value="M">Size M</option>
+                        <option value="L">Size L</option>
+                        <option value="XL">Size XL</option>
+                    </select>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+            </div>
+        <section id="giay" style="margin-top: 50px;">
+    <h2 class="section-title">Giày Đá Banh</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="images/Nike Mercurial Vapor 15.webp" alt="">
+            <h3>Nike Mercurial Vapor 15</h3>
+            <p class="price">2.500.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Nike Superfly 9.webp" alt="">
+            <h3>Nike Superfly 9</h3>
+            <p class="price">2.900.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Adidas Predator Edge.jpg" alt="">
+            <h3>Adidas Predator Edge</h3>
+            <p class="price">2.300.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Adidas X Speedportal.webp" alt="">
+            <h3>Adidas X Speedportal</h3>
+            <p class="price">2.600.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Puma Future Ultimate.webp" alt="">
+            <h3>Puma Future Ultimate</h3>
+            <p class="price">2.400.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Puma Ultra Speed.webp" alt="">
+            <h3>Puma Ultra Speed</h3>
+            <p class="price">2.200.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Mizuno Morelia Neo.webp" alt="">
+            <h3>Mizuno Morelia Neo</h3>
+            <p class="price">3.100.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Mizuno Alpha Speed.jpg" alt="">
+            <h3>Mizuno Alpha Speed</h3>
+            <p class="price">2.700.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Nike Tiempo Legend 10.webp" alt="">
+            <h3>Nike Tiempo Legend 10</h3>
+            <p class="price">2.800.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Adidas Copa Pure.jpeg" alt="">
+            <h3>Adidas Copa Pure</h3>
+            <p class="price">2.600.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Puma King Platinum.webp" alt="">
+            <h3>Puma King Platinum</h3>
+            <p class="price">2.900.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Nike Phantom GX.webp" alt="">
+            <h3>Nike Phantom GX</h3>
+            <p class="price">2.650.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Adidas Crazyfast.webp" alt="">
+            <h3>Adidas Crazyfast</h3>
+            <p class="price">2.400.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Puma Ultra Match.jpg" alt="">
+            <h3>Puma Ultra Match</h3>
+            <p class="price">1.900.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Nike Zoom Air.webp" alt="">
+            <h3>Nike Zoom Air</h3>
+            <p class="price">2.100.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Adidas Predator Accuracy.jpeg" alt="">
+            <h3>Adidas Predator Accuracy</h3>
+            <p class="price">2.350.000đ</p>
+            <select class="size-select">
+                <option value="">Chọn size</option>
+                <option>38</option><option>39</option><option>40</option>
+                <option>41</option><option>42</option><option>43</option><option>44</option>
+            </select>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+    </div>
+<section id="phu-kien" style="margin-top: 50px;">
+    <h2 class="section-title">Phụ Kiện</h2>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="images/bongdafifa.jpg" alt="Bóng FIFA Pro">
+            <h3>Bóng FIFA Pro</h3><p class="price">1.500.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/gangtaythumon.jpg" alt="Găng tay thủ môn">
+            <h3>Găng Tay Thủ Môn</h3><p class="price">950.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/banggoi.jpg" alt="Băng gối">
+            <h3>Băng Gối Hỗ Trợ</h3><p class="price">250.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/vochongtruot.jpg" alt="Vớ">
+            <h3>Vớ Chống Trượt Cao Cấp</h3><p class="price">95.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/tuidung2ngan.jpg" alt="Túi giày">
+            <h3>Túi Đựng Giày 2 Ngăn</h3><p class="price">180.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/binhthethao.jpg" alt="Bình nước">
+            <h3>Bình Nước Thể Thao 1L</h3><p class="price">120.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/bangquancocaosu.jpg" alt="Băng cơ">
+            <h3>Băng Quấn Cơ Cao Su</h3><p class="price">35.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/coitrongtai.jpg" alt="Còi">
+            <h3>Còi Trọng Tài Fox 40</h3><p class="price">220.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <!-- 10 thêm phụ kiện -->
+        <div class="product-card">
+            <img src="images/gangtaytapluyen.jpg" alt="Găng tay tập">
+            <h3>Găng Tay Tập Luyện</h3><p class="price">650.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        
+        <div class="product-card">
+            <img src="images/baohochantay.jpg" alt="Bảo hộ">
+            <h3>Bảo Hộ Chân Tay</h3><p class="price">320.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+       
+        <div class="product-card">
+            <img src="images/votapgym.jpg" alt="Vớ Gym">
+            <h3>Vớ Tập Gym</h3><p class="price">85.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        
+        <div class="product-card">
+            <img src="images/khantapthethao.jpg" alt="Khăn tập">
+            <h3>Khăn Tập Thể Thao</h3><p class="price">99.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        
+        <div class="product-card">
+            <img src="images/donghothethao.jpg" alt="Đồng hồ">
+            <h3>Đồng Hồ Thể Thao</h3><p class="price">450.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/gangtaylion.jpg" alt="Găng Lion">
+            <h3>Găng Tay Lion Sport</h3><p class="price">790.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/vongdeotaysport.jpg" alt="Vòng đeo tay">
+            <h3>Vòng Đeo Tay Sport</h3><p class="price">59.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/tuidungdanag.jpg" alt="Túi đựng bóng">
+            <h3>Túi Đựng Bóng Đa Năng</h3><p class="price">280.000đ</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+
+    </div>
+</section>
+    </main>
+
+    <div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeAuthModal()">&times;</span>
+        
+        <div class="auth-tabs">
+            <button id="tabLogin" class="active" onclick="toggleAuth('login')">Đăng Nhập</button>
+            <button id="tabReg" onclick="toggleAuth('reg')">Đăng Ký</button>
+        </div>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <input type="text" id="lUser" placeholder="Tên đăng nhập / Email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="lPass" placeholder="Mật khẩu" required>
+            </div>
+            <button type="submit" class="auth-btn">ĐĂNG NHẬP</button>
+        </form>
+
+        <form id="regForm" style="display: none;">
+            <input type="text" id="rName" placeholder="Họ và tên" required>
+            <input type="email" id="rEmail" placeholder="Email" required>
+            <input type="password" id="rPass" placeholder="Mật khẩu" required>
+            <button type="submit" class="auth-btn" style="background: #1a1a1a; color: white;">TẠO TÀI KHOẢN</button>
+        </form>
+    </div>
+</div>
+
+    <footer class="footer">
+    <div class="footer-container">
+
+        <!-- Cột 1 -->
+        <div class="footer-col">
+            <h3>VỀ GB-SPORT</h3>
+            <p>
+                Với kinh nghiệm nhiều năm trong ngành thể thao, 
+                GB-Sport mang đến các sản phẩm chất lượng cao, 
+                giá tốt cho người yêu bóng đá trên toàn quốc.
+            </p>
+
+            <!-- Ảnh local để không bị vỡ -->
+            <img src="images/logotb.png" alt="Đã thông báo Bộ Công Thương" class="footer-img">
+        </div>
+
+        <!-- Cột 2 -->
+        <div class="footer-col">
+            <h3>HỖ TRỢ KHÁCH HÀNG</h3>
+            <ul>
+                <li>Giới thiệu</li>
+                <li>Hướng dẫn chọn size</li>
+                <li>Chính sách đổi trả</li>
+                <li>Chính sách bảo mật</li>
+                <li>Liên hệ</li>
+            </ul>
+        </div>
+
+        <!-- Cột 3 -->
+        <div class="footer-col">
+            <h3>CHĂM SÓC KHÁCH HÀNG</h3>
+
+            <p class="footer-contact">📞 0981 85 14 42</p>
+            <p class="footer-contact">✉ giabaosport@gmail.com</p>
+
+            <div class="footer-social">
+                <span>🌐</span>
+                <span>📘</span>
+                <span>📷</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 GB-Sport Shop - Uy tín tạo niềm tin
+    </div>
+</footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
